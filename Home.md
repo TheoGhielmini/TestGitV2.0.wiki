@@ -1,1 +1,27 @@
 Welcome to the TestGitV2.0 wiki!
+# Marche à suivre Repository Git
+1. Créer le repository sur GitHub
+2. Ajouter les collaborateurs sur le repository
+3. Créer un nouveau projet sur visual studio 2022
+4. Initialiser Git en cliquant sur "ajouter au contrôle de code source"
+![limage](C:\Users\Theo.GHIELMINI\TestGitV2.0.wiki\ImagesGit\AjoutGit.PNG "Ajout")
+5. Sélectionner "local uniquement"
+6. Ouvrir le terminal PowerShell de Visual Studio 2022
+7. Lier le projet local au repository GitHub en ligne
+8. Initialiser Git Flow avec la commande 
+```csharp
+[query]
+
+git flow init
+
+[result]
+```
+9. Envoyer les modifications effectuées sur le repositiory en ligne
+```csharp
+[query]
+
+git push --set-upstream origin develop
+
+[result]
+```
+10. Votre repository est prêt vous êtes contents
