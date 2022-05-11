@@ -5,7 +5,9 @@ Welcome to the TestGitV2.0 wiki!
 3. Créer un nouveau projet sur visual studio 2022
 4. Initialiser Git en cliquant sur "ajouter au contrôle de code source"
 ![limage](./ImagesGit/AjoutGit.jpg "Ajout")
+
 5. Sélectionner "local uniquement"
+![image2](./ImagesGit/LocalUniquement.jpg "Image2")
 6. Ouvrir le terminal PowerShell de Visual Studio 2022
 7. Lier le projet local au repository GitHub en ligne
 8. Initialiser Git Flow avec la commande 
