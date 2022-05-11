@@ -4,7 +4,7 @@ Welcome to the TestGitV2.0 wiki!
 2. Ajouter les collaborateurs sur le repository
 3. Créer un nouveau projet sur visual studio 2022
 4. Initialiser Git en cliquant sur "ajouter au contrôle de code source"
-![limage](./ImagesGit/AjoutGit.PNG "Ajout")
+![limage](./ImagesGit/AjoutGit.jpg "Ajout")
 5. Sélectionner "local uniquement"
 6. Ouvrir le terminal PowerShell de Visual Studio 2022
 7. Lier le projet local au repository GitHub en ligne
