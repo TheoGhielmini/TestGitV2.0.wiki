@@ -36,6 +36,6 @@ git push --set-upstream origin develop
 
 [result]
 ```
-10. Vous trouverez toutes les explications des commandes Git Flow sur [Workflow Gitflow](https://www.atlassian.com/fr/git/tutorials/comparing-workflows/gitflow-workflow)
+10. Votre repository est prêt vous êtes contents
 
-11. Votre repository est prêt vous êtes contents
+11. Vous trouverez toutes les explications des commandes Git Flow sur [Workflow Gitflow](https://www.atlassian.com/fr/git/tutorials/comparing-workflows/gitflow-workflow)
