@@ -10,10 +10,12 @@ Welcome to the TestGitV2.0 wiki!
 5. Sélectionner "local uniquement"
 
 ![image2](./ImagesGit/LocalUniquement.jpg)
+
 6. Ouvrir le terminal PowerShell de Visual Studio 2022
 7. Lier le projet local au repository GitHub en ligne, en effectuant les commandes données dans votre repository en ligne GitHub
 
 ![image3](./ImagesGit/Capture_LI.jpg)
+
 8. Initialiser Git Flow avec la commande 
 ```csharp
 [query]
